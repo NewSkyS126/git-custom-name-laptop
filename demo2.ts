@@ -1,0 +1,1 @@
+let demo2: string = "tom";
