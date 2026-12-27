@@ -6,3 +6,5 @@
 苹果
 
 feauter测试 nihao 
+
+function1_test
